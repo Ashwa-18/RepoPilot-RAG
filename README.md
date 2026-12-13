@@ -2,7 +2,8 @@
 
 A GitHub Repository RAG Analyzer. Paste any public GitHub repository URL to get a quick analysis of its structure, libraries, datasets and models, and then ask questions about its code in a chat powered by Retrieval-Augmented Generation (RAG).
 
-
+![Dashboard](dashboard.jpeg)
+![Chat](chat.jpeg)
 ## Features
 
 - **Repository analysis**: stars, forks, dates, repo size, Python and notebook file counts, total lines of code, libraries from `requirements.txt`, datasets, models, and language breakdown.
